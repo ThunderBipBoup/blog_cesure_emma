@@ -69,6 +69,12 @@ h2 {
     color: var(--light-green);
 }
 
+.semaine {
+    font-size: 200%;
+    color: var(--dark-green);
+    padding:3% 0% 0% 5%;
+}
+
 .jour-anecdote{    
     padding:5% 0% 0% 5%;
     white-space: nowrap;
